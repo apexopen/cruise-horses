@@ -1,0 +1,12 @@
+{
+  "key.category.horsecruisecontrol.controls": "Horse Cruise Control",
+  "key.horsecruisecontrol.toggle": "Toggle Auto-Cruise",
+  "key.horsecruisecontrol.speed_up": "Increase Speed (+5 b/s)",
+  "key.horsecruisecontrol.speed_down": "Decrease Speed (-5 b/s)",
+  "key.horsecruisecontrol.brake": "Brake (hold)",
+  "key.horsecruisecontrol.water_walk": "Toggle Walk on Water",
+  "key.horsecruisecontrol.fly_up": "Fly Up (hold)",
+  "key.horsecruisecontrol.fly_down": "Fly Down / Land (hold)",
+  "key.horsecruisecontrol.turn_left": "Turn Left",
+  "key.horsecruisecontrol.turn_right": "Turn Right"
+}
